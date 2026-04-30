@@ -1,0 +1,7 @@
+title: Calnote
+description: 食べることが、ちからになる。
+url: "https://calnote.xhink.app"
+lang: ja
+
+plugins:
+  - jekyll-redirect-from
