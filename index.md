@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Calnote
+title: Eatine
 ---
 
-# Calnote
+# Eatine
 
 **食べることが、ちからになる。**
 
